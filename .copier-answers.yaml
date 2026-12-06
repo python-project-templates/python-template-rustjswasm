@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: 061b0ea
+_commit: d0367ae
 _src_path: https://github.com/python-project-templates/base.git
 add_docs: true
 add_extension: rustjswasm
@@ -11,3 +11,4 @@ project_description: A Rust-Python project template
 project_name: python template rust
 python_version_primary: '3.11'
 team: Python Project Template Authors
+use_abi3: true
